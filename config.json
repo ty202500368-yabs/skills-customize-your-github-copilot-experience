@@ -65,6 +65,20 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Create and test REST API routes using FastAPI and Pydantic",
+      "path": "assignments/building-rest-apis-fastapi",
+      "dueDate": "2027-01-02",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter_code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
