@@ -79,6 +79,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "debugging-and-unit-testing-python",
+      "title": "Debugging and Unit Testing Python",
+      "description": "Find bugs, handle invalid input, and write tests with pytest",
+      "path": "assignments/debugging-and-unit-testing-python",
+      "dueDate": "2027-01-02",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter_code.py",
+          "type": "python"
+        },
+        {
+          "name": "Starter Tests",
+          "file": "test_starter_code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
